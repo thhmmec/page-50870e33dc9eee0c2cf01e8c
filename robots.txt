@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://5zt0ve.cn/sitemap.xml
